@@ -1,0 +1,46 @@
+! Carbonfox theme for XTerm (based on Nightfox / Kitty)
+! ------------------------------------------------------
+
+XTerm*foreground:  #f2f4f8
+XTerm*background:  #161616
+XTerm*cursorColor: #f2f4f8
+XTerm*cursorText:  #161616
+XTerm*highlightTextColor: #f2f4f8
+XTerm*highlightColor: #2a2a2a
+XTerm*pointerColor: #25be6a
+
+! Borders, tabs, etc. — xterm does not support tab colors like kitty does,
+! so we willl just keep the base 16-color palette.
+
+! Basic 16 colors
+XTerm*color0:  #282828
+XTerm*color1:  #ee5396
+XTerm*color2:  #25be6a
+XTerm*color3:  #ebcb8b
+XTerm*color4:  #78a9ff
+XTerm*color5:  #be95ff
+XTerm*color6:  #33b1ff
+XTerm*color7:  #dfdfe0
+
+XTerm*color8:  #484848
+XTerm*color9:  #f16da6
+XTerm*color10: #46c880
+XTerm*color11: #f0d399
+XTerm*color12: #8cb6ff
+XTerm*color13: #c8a5ff
+XTerm*color14: #52bdff
+XTerm*color15: #e4e4e5
+
+! Extra accent colors (optional)
+XTerm*color16: #3ddbd9
+XTerm*color17: #ff7eb6
+
+! General appearance
+XTerm*faceName: JetBrainsMonoNL Nerd Font
+XTerm*faceSize: 16
+XTerm*scrollBar: false
+XTerm*saveLines: 5000
+
+! Cursor settings
+XTerm*cursorBlink: false         ! Disable cursor blinking
+XTerm*cursorUnderline: false     ! Use block shape (true = underline)
